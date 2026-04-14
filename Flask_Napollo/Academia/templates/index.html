@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Academia</title>
+    <link rel="stylesheet" href="/static/estilo.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Alunos da Academia</h1>
+
+    <div class="top-bar">
+        <a href="/create" class="btn btn-create">Cadastrar</a>
+    </div>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Idade</th>
+        <th>Plano</th>
+        <th>Peso</th>
+        <th>Ações</th>
+    </tr>
+
+    {% for aluno in alunos %}
+    <tr>
+        <td>{{ aluno.id }}</td>
+        <td>{{ aluno.nome }}</td>
+        <td>{{ aluno.idade }}</td>
+        <td>{{ aluno.plano }}</td>
+        <td>{{ aluno.peso }} kg</td>
+        <td>
+            <a href="/edit/{{ aluno.id }}" class="btn btn-edit">Editar</a>
+            <a href="/delete/{{ aluno.id }}" class="btn btn-delete">Excluir</a>
+        </td>
+    </tr>
+    {% endfor %}
+    </table>
+</div>
+</body>
+</html>

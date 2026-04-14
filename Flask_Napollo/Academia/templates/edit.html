@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Editar Aluno</title>
+    <link rel="stylesheet" href="/static/estilo.css">
+</head>
+<body>
+
+<h1>Editar Aluno</h1>
+
+<form method="POST">
+    <input type="text" name="nome" value="{{ aluno.nome }}" required>
+    <input type="number" name="idade" value="{{ aluno.idade }}" required>
+    <input type="text" name="plano" value="{{ aluno.plano }}" required>
+    <input type="number" name="peso" value="{{ aluno.peso }}" required>
+
+    <button type="submit">Atualizar</button>
+</form>
+
+<a href="/" class="voltar">Voltar</a>
+
+</body>
+</html>
